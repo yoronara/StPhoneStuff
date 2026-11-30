@@ -45,6 +45,16 @@ Rule: **the phone on screen belongs to whoever sends the message, and the header
 
 Optional saved name, in parentheses after the receiver: `[[sms:Simon (❤)|Today 07:52]]` shows only the heart. Saved names are kept per phone in the panel (**Celular** box) and always win over what the bot writes; the bot can invent new ones and they are remembered. Old styles still work (`[[sms:Simon|❤|time]]`, `>>` / `::` lines): when a chat is opened, the extension rewrites every finished SMS block in the clear form above, so the bot copies the right format from the chat history. Lock screen notifications accept saved names too: `! Simon (❤): you up?`. The panel title shows the installed version.
 
+### Blocking
+
+```
+[[block:Simon]]
+[[unblock:Simon]]
+[[block:Jin|Simon]]
+```
+
+One line on its own. With one name, whoever wrote that chat message blocks that person (in your messages, your character). With two names: first blocks second. It shows a small screen with "You have blocked this contact." From then on, texts from the blocked person show a red **!** and **Not Delivered** on their phone, the blocker's chat shows the blocked notice, and the bot is told who is blocked until an `[[unblock:...]]`.
+
 ### Group chat
 
 ```
