@@ -37,12 +37,12 @@ The bot uses these on its own. You can also write them in your messages.
 
 ```
 [[sms:Simon|❤|Today 07:52|Jin]]
-Simon: you up?
-Jin: yeah
+@Simon: you up?
+@Jin: yeah
 [[/sms]]
 ```
 
-Fields: contact | saved as | time | phone owner. If the owner is missing, the extension decides: in the bot's messages it is the bot's character's phone (when they are in the chat), otherwise your character's, and it writes the owner into the tag so it never changes. Each line starts with the sender's name; the extension puts the phone owner's messages on the right, so the bot can't swap sides. The header always shows the **other** person: if the bot writes the owner there, it is corrected. Fields in the wrong order (time in the second field, etc.) are fixed automatically. The old style also still works: `::` / `<<` for received and `>>` for sent.
+Fields: contact | saved as | time | phone owner. If the owner is missing, the extension decides: in the bot's messages it is the bot's character's phone (when they are in the chat), otherwise your character's, and it writes the owner into the tag so it never changes. Each line starts with `@` and the sender's name (the `@` matters: SillyTavern stops generating when a line starts with a character's name and a colon); the extension puts the phone owner's messages on the right, so the bot can't swap sides. The header always shows the **other** person: if the bot writes the owner there, it is corrected. Fields in the wrong order (time in the second field, etc.) are fixed automatically. The old style also still works: `::` / `<<` for received and `>>` for sent.
 
 `[[sms:Simon|❤|...]]` shows only the heart, with Simon's picture. `[[sms:Jin|the IT girl|Today 07:52|Simon]]` is Simon's phone. Saved names are kept per phone in the panel (**Celular** box). Lock screen notifications accept the same: `! Simon|❤: you up?` (the owner is the one in `[[lock:Owner|...]]`).
 
