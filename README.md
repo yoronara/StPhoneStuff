@@ -44,7 +44,7 @@ The bot uses these on its own. You can also write them in your messages.
 
 One line per text, starting with `@` and the sender's name (the `@` matters: SillyTavern stops generating when a line starts with a character's name and a colon). The time is optional (`[[sms]]` works). When only one person texts, say who receives it: `[[sms:Jin|07:52]]`.
 
-The screen is always drawn the same way: **your character is on the right** (blue); if they are not in the chat, the bot's character is; otherwise whoever texted last. The header shows the other person, with the name your character saved them under (panel, **Celular** box: who + saved as). Texts the bot repeats from an earlier block of the same message are not shown again.
+The screen is always drawn the same way: **your character is on the right** (blue); if they are not in the chat, the bot's character is; otherwise whoever texted last. Received texts show the sender's little picture (on the last text of each run, like iMessage). The header shows the other person, with the name your character saved them under (panel, **Celular** box: who + saved as). Texts the bot repeats from an earlier block of the same message are not shown again.
 
 Older styles still work (`[[sms:Simon|❤|time]]`, `>>` / `::` lines) and are rewritten in the form above when a chat is opened, so the bot copies the simple format. The panel title shows the installed version.
 
