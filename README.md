@@ -53,7 +53,7 @@ Optional saved name, in parentheses after the receiver: `[[sms:Simon (❤)|Today
 [[block:Jin|Simon]]
 ```
 
-One line on its own. With one name, whoever wrote that chat message blocks that person (in your messages, your character). With two names: first blocks second. It shows a small screen with "You have blocked this contact." From then on, texts from the blocked person show a red **!** and **Not Delivered** on their phone, the blocker's chat shows the blocked notice, and the bot is told who is blocked until an `[[unblock:...]]`.
+One line on its own, or inside an SMS block (then the notice appears at that point of the chat). With one name, whoever wrote that chat message blocks that person (in your messages, your character). With two names: first blocks second. It shows a small screen with "You have blocked this contact." From then on, texts from the blocked person show a red **!** and **Not Delivered** on their phone, the blocker's chat shows the blocked notice, and the bot is told who is blocked until an `[[unblock:...]]`.
 
 ### Group chat
 
