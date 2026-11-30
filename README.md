@@ -43,7 +43,7 @@ The bot uses these on its own. You can also write them in your messages.
 
 Rule: **the phone on screen belongs to whoever sends the message, and the header is the person receiving it.** Simon texting Jin shows Simon's phone with Jin at the top; Jin texting Simon shows Jin's phone with Simon at the top. In a back-and-forth, it is the phone of whoever sent the last message. Each line starts with `@` and the sender's name (the `@` matters: SillyTavern stops generating when a line starts with a character's name and a colon). The extension works out sides, header and pictures from these names, so it stays right even if the bot puts the wrong name in the header.
 
-Optional middle field: how the sender saved the receiver, e.g. `[[sms:Simon|❤|Today 07:52]]`. Saved names are kept per phone in the panel (**Celular** box); the bot can invent new ones and they are remembered. The old style also still works: `::` / `<<` for received and `>>` for sent (then the header is the contact as written). Lock screen notifications accept saved names too: `! Simon|❤: you up?`.
+Optional middle field: how the sender saved the receiver, e.g. `[[sms:Simon|❤|Today 07:52]]`. Saved names are kept per phone in the panel (**Celular** box); the bot can invent new ones and they are remembered. The old style also still works: `>>` is sent by whoever wrote that chat message (you, or the bot's character), `::` / `<<` by the other person. When one chat message has several SMS blocks between the same two people, each phone screen also shows the earlier ones above, like the history of a real conversation. Lock screen notifications accept saved names too: `! Simon|❤: you up?`.
 
 ### Group chat
 
