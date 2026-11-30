@@ -18,7 +18,7 @@ If you were using your own regex scripts or prompt toggles for phone screens, tu
   - **Wallpaper**: the background of their phone's lock screen.
   - **Instagram**: handle, display name, bio, posts, followers, following, highlights and button (Follow, Following or Edit profile).
   - **X / Twitter**: handle, display name and followers. It can (and should) be different from Instagram.
-  - **Photos**: add several at once and write a short description for each one, preferably in English (it is only for the bot, never shown as a caption). Choose what each photo is for: **Perfil** (already posted before the story, shown on the grid), **Posts**, **Stories** or **Posts e stories**. A photo never comes out twice in the same chat.
+  - **Photos**: add several at once and write a short description for each one, preferably in English (it is only for the bot, never shown as a caption). Choose what each photo is for: **Perfil** (already posted before the story, shown on the grid), **Posts**, **Stories**, **Posts e stories** or **Namoro** (dating app profile). A photo never comes out twice in the same chat.
 - **Ícones dos apps**: tap each app (Instagram, X, Spotify, WhatsApp…) to upload its icon. They are used in lock screen notifications and the music player. Without one, a simple drawn icon is used.
 - **Aplicar e recarregar chat** ("Apply and reload chat"): use it after editing. The button is highlighted when there are unsaved changes.
 - **Importar / Exportar** ("Import / Export"): saves and loads everyone in a `.json` file. Handy for backups or for moving to another ST.
@@ -100,6 +100,15 @@ The grid shows the posts made in the chat first, then the photos marked as "on p
 ```
 
 The `♪` line (music playing) and the `!` lines (notifications) are optional. A notification can come from a person in the panel (shown with their picture) or from an app: Instagram, X, Messages, WhatsApp, Spotify, Mail, Gmail, Phone, Missed call, Calendar, Discord, Tinder. The wallpaper is the phone owner's, set in the panel.
+
+### Dating app
+
+```
+[[date:Name|27|3 km away|short bio]]
+[[match:Phone owner|Other person]]
+```
+
+`date` shows a swipe card: big photo, name, age, distance, bio and the round buttons. `match` shows the match screen with both pictures. Photos come from the person's photos marked **Namoro** in the panel (up to 5, shown as dots); without those, the profile photos or the profile picture are used.
 
 ### Rescue
 
