@@ -18,10 +18,14 @@ If you were using your own regex scripts or prompt toggles for phone screens, tu
   - **Wallpaper**: the background of their phone's lock screen.
   - **Instagram**: handle, display name, bio, posts, followers, following, highlights and button (Follow, Following or Edit profile).
   - **X / Twitter**: handle, display name and followers. It can (and should) be different from Instagram.
-  - **Photos**: add several at once and write a short description for each one, preferably in English. Tick **no perfil** ("on profile") on photos that were already posted before the story starts: they appear on the grid. The rest are kept for the bot to post.
+  - **Photos**: add several at once and write a short description for each one, preferably in English (it is only for the bot, never shown as a caption). Choose what each photo is for: **Perfil** (already posted before the story, shown on the grid), **Posts**, **Stories** or **Posts e stories**. A photo never comes out twice in the same chat.
 - **Aplicar e recarregar chat** ("Apply and reload chat"): use it after editing. The button is highlighted when there are unsaved changes.
 - **Importar / Exportar** ("Import / Export"): saves and loads everyone in a `.json` file. Handy for backups or for moving to another ST.
 - **Instructions and reminder**: the extension already teaches the bot all the tags. Depth controls where they go in the prompt.
+
+## 📱 Post button
+
+Next to the chat box there is a 📱 button. Tap it, choose **Post insta**, **Story** or **Post no X**, pick who is posting, tap a photo (or leave it random; on X, no photo by default), write the caption and tap **Colocar na mensagem**. The tag is written into your message for you, photo included.
 
 ## Tags
 
@@ -57,6 +61,8 @@ For texts and groups: one message per line, **no blank lines** inside the block,
 [[x:Name|2m|post text|12 likes, 3 reposts, 1 reply, 400 views, 2 bookmarks]]
 ```
 
+X posts can carry a photo too: use the 📱 button and pick one.
+
 The numbers are optional. Without them, the extension makes up numbers that fit the account's size.
 
 ### Instagram post
@@ -65,7 +71,7 @@ The numbers are optional. Without them, the extension makes up numbers that fit 
 [[post:Name|caption|200 likes, 4 comments]]
 ```
 
-The photo is picked at random from that person's photos that haven't been posted in this chat yet. Before each response the bot is told which photo comes next, so the caption matches. Once posted, the photo is saved in the message and never changes.
+The photo is picked at random from that person's free photos for posts. Before each response the bot is told which photo a new post would use, and which photos were already posted, so it describes the right one. Once posted, the photo is saved in the message and never changes. If the caption is just the photo description, the card hides it.
 
 ### Story
 
