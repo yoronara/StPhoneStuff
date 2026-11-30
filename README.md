@@ -36,15 +36,14 @@ The bot uses these on its own. You can also write them in your messages.
 ### Text messages
 
 ```
-[[sms:Simon|❤|Today 07:52|Jin]]
+[[sms:Jin|Today 07:52]]
 @Simon: you up?
-@Jin: yeah
 [[/sms]]
 ```
 
-Fields: contact | saved as | time | phone owner. If the owner is missing, the extension decides: in the bot's messages it is the bot's character's phone (when they are in the chat); in your messages it is your character's phone. The extension never adds fields to your tag; it only fixes the order when the time is in the wrong place. Each line starts with `@` and the sender's name (the `@` matters: SillyTavern stops generating when a line starts with a character's name and a colon); the extension puts the phone owner's messages on the right, so the bot can't swap sides. The header always shows the **other** person: if the bot writes the owner there, it is corrected. Fields in the wrong order (time in the second field, etc.) are fixed automatically. The old style also still works: `::` / `<<` for received and `>>` for sent.
+Rule: **the phone on screen belongs to whoever sends the message, and the header is the person receiving it.** Simon texting Jin shows Simon's phone with Jin at the top; Jin texting Simon shows Jin's phone with Simon at the top. In a back-and-forth, it is the phone of whoever sent the last message. Each line starts with `@` and the sender's name (the `@` matters: SillyTavern stops generating when a line starts with a character's name and a colon). The extension works out sides, header and pictures from these names, so it stays right even if the bot puts the wrong name in the header.
 
-`[[sms:Simon|❤|...]]` shows only the heart, with Simon's picture. `[[sms:Jin|the IT girl|Today 07:52|Simon]]` is Simon's phone. Saved names are kept per phone in the panel (**Celular** box). Lock screen notifications accept the same: `! Simon|❤: you up?` (the owner is the one in `[[lock:Owner|...]]`).
+Optional middle field: how the sender saved the receiver, e.g. `[[sms:Simon|❤|Today 07:52]]`. Saved names are kept per phone in the panel (**Celular** box); the bot can invent new ones and they are remembered. The old style also still works: `::` / `<<` for received and `>>` for sent (then the header is the contact as written). Lock screen notifications accept saved names too: `! Simon|❤: you up?`.
 
 ### Group chat
 
