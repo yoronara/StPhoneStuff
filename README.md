@@ -36,14 +36,17 @@ The bot uses these on its own. You can also write them in your messages.
 ### Text messages
 
 ```
-[[sms:Jin|Today 07:52]]
+[[sms 07:52]]
 @Simon: you up?
+@Jin: yeah
 [[/sms]]
 ```
 
-Rule: **the phone on screen belongs to whoever sends the message, and the header is the person receiving it.** Simon texting Jin shows Simon's phone with Jin at the top; Jin texting Simon shows Jin's phone with Simon at the top. In a back-and-forth, it is the phone of whoever sent the last message. When a side character texts one of the two main characters (yours or the bot's), it is always shown on the main character's phone, with the side character at the top. Each line starts with `@` and the sender's name (the `@` matters: SillyTavern stops generating when a line starts with a character's name and a colon). The extension works out sides, header and pictures from these names, so it stays right even if the bot puts the wrong name in the header.
+One line per text, starting with `@` and the sender's name (the `@` matters: SillyTavern stops generating when a line starts with a character's name and a colon). The time is optional (`[[sms]]` works). When only one person texts, say who receives it: `[[sms:Jin|07:52]]`.
 
-Optional saved name, in parentheses after the receiver: `[[sms:Simon (❤)|Today 07:52]]` shows only the heart. Saved names are kept per phone in the panel (**Celular** box) and always win over what the bot writes; the bot can invent new ones and they are remembered. Old styles still work (`[[sms:Simon|❤|time]]`, `>>` / `::` lines): when a chat is opened, the extension rewrites every finished SMS block in the clear form above, so the bot copies the right format from the chat history. Lock screen notifications accept saved names too: `! Simon (❤): you up?`. When one chat message has several SMS blocks between the same two people, texts the bot repeats from an earlier block are not shown again. The panel title shows the installed version.
+The screen is always drawn the same way: **your character is on the right** (blue); if they are not in the chat, the bot's character is; otherwise whoever texted last. The header shows the other person, with the name your character saved them under (panel, **Celular** box: who + saved as). Texts the bot repeats from an earlier block of the same message are not shown again.
+
+Older styles still work (`[[sms:Simon|❤|time]]`, `>>` / `::` lines) and are rewritten in the form above when a chat is opened, so the bot copies the simple format. The panel title shows the installed version.
 
 ### Blocking
 
