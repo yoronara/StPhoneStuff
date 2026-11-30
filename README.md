@@ -14,11 +14,12 @@ If you were using your own regex scripts or prompt toggles for phone screens, tu
 
 - **Add person**: name and aliases. Aliases make the picture show up even when the bot uses another name (e.g. "Ghost" for "Simon").
 - **Circle**: tap it to pick the profile picture. It is uploaded straight into your ST.
-- **Arrow**: opens that person's options.
-  - **Wallpaper**: the background of their phone's lock screen.
+- **Arrow**: opens that person's apps, one box per app. Tick the box of each app the person has; unticked apps stay closed and the bot is not told about them.
+  - **Celular** (phone): the wallpaper of their lock screen.
   - **Instagram**: handle, display name, bio, posts, followers, following, highlights and button (Follow, Following or Edit profile).
   - **X / Twitter**: handle, display name and followers. It can (and should) be different from Instagram.
-  - **Photos**: add several at once and write a short description for each one, preferably in English (it is only for the bot, never shown as a caption). Choose what each photo is for: **Perfil** (already posted before the story, shown on the grid), **Posts**, **Stories**, **Posts e stories** or **Namoro** (dating app profile). A photo never comes out twice in the same chat.
+  - **App de namoro** (dating app): age, distance, job, bio and up to 5 profile photos (the first one is the main photo).
+  - **Photos** (Instagram and X): add several at once and write a short description for each one, preferably in English (it is only for the bot, never shown as a caption). Choose what each photo is for: **Perfil** (already posted before the story, shown on the grid), **Posts**, **Stories**, or **Posts e stories**. A photo never comes out twice in the same chat.
 - **Ícones dos apps**: tap each app (Instagram, X, Spotify, WhatsApp…) to upload its icon. They are used in lock screen notifications and the music player. Without one, a simple drawn icon is used.
 - **Aplicar e recarregar chat** ("Apply and reload chat"): use it after editing. The button is highlighted when there are unsaved changes.
 - **Importar / Exportar** ("Import / Export"): saves and loads everyone in a `.json` file. Handy for backups or for moving to another ST.
@@ -104,11 +105,12 @@ The `♪` line (music playing) and the `!` lines (notifications) are optional. A
 ### Dating app
 
 ```
-[[date:Name|27|3 km away|short bio]]
-[[match:Phone owner|Other person]]
+[[date:Sarah]]
+[[date:Sarah|27|3 km away|short bio]]
+[[match:Jin|Sarah]]
 ```
 
-`date` shows a swipe card: big photo, name, age, distance, bio and the round buttons. `match` shows the match screen with both pictures. Photos come from the person's photos marked **Namoro** in the panel (up to 5, shown as dots); without those, the profile photos or the profile picture are used.
+`date` shows a swipe card: big photo, name, age, distance, job, bio and the round buttons. With just the name, everything comes from the person's **App de namoro** box in the panel; anything written in the tag replaces the saved value. `match` shows the match screen with both pictures (phone owner first). Photos come from the dating app box (up to 5, shown as dots); without those, the profile photos or the profile picture are used. Only people with the dating app ticked are offered to the bot.
 
 ### Rescue
 
