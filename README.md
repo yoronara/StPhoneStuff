@@ -36,15 +36,15 @@ The bot uses these on its own. You can also write them in your messages.
 ### Text messages
 
 ```
-[[sms:Name|Today 07:52]]
-:: received message
->> sent message
+[[sms:Simon|❤|Today 07:52]]
+Simon: you up?
+Jin: yeah
 [[/sms]]
 ```
 
-`<<` also works instead of `::`.
+Fields: contact | saved as | time | phone owner (optional, default: your character). Each line starts with the sender's name; the extension puts the phone owner's messages on the right, so the bot can't swap sides. The header always shows the **other** person: if the bot writes the owner there, it is corrected. Fields in the wrong order (time in the second field, etc.) are fixed automatically. The old style also still works: `::` / `<<` for received and `>>` for sent.
 
-To show the contact the way it is saved in the phone, add a middle field, and optionally whose phone it is at the end (default: your character's phone): `[[sms:Simon|❤|Today 07:52]]` is your character's chat with Simon, shown only as the heart; `[[sms:Jin|the IT girl|Today 07:52|Simon]]` is Simon's phone. The picture is always the contact's. Lock screen notifications accept the same: `! Simon|❤: you up?` (the owner is the one in `[[lock:Owner|...]]`).
+`[[sms:Simon|❤|...]]` shows only the heart, with Simon's picture. `[[sms:Jin|the IT girl|Today 07:52|Simon]]` is Simon's phone. Saved names are kept per phone in the panel (**Celular** box). Lock screen notifications accept the same: `! Simon|❤: you up?` (the owner is the one in `[[lock:Owner|...]]`).
 
 ### Group chat
 
