@@ -19,6 +19,7 @@ If you were using your own regex scripts or prompt toggles for phone screens, tu
   - **Instagram**: handle, display name, bio, posts, followers, following, highlights and button (Follow, Following or Edit profile).
   - **X / Twitter**: handle, display name and followers. It can (and should) be different from Instagram.
   - **Photos**: add several at once and write a short description for each one, preferably in English (it is only for the bot, never shown as a caption). Choose what each photo is for: **Perfil** (already posted before the story, shown on the grid), **Posts**, **Stories** or **Posts e stories**. A photo never comes out twice in the same chat.
+- **Ícones dos apps**: tap each app (Instagram, X, Spotify, WhatsApp…) to upload its icon. They are used in lock screen notifications and the music player. Without one, a simple drawn icon is used.
 - **Aplicar e recarregar chat** ("Apply and reload chat"): use it after editing. The button is highlighted when there are unsaved changes.
 - **Importar / Exportar** ("Import / Export"): saves and loads everyone in a `.json` file. Handy for backups or for moving to another ST.
 - **Instructions and reminder**: the extension already teaches the bot all the tags. Depth controls where they go in the prompt.
