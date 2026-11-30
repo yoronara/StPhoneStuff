@@ -17,7 +17,7 @@ If you were using your own regex scripts or prompt toggles for phone screens, tu
 - **Arrow**: opens that person's apps, one box per app. Tick the box of each app the person has; unticked apps stay closed and the bot is not told about them.
   - **Celular** (phone): the wallpaper of their lock screen.
   - **Instagram**: handle, display name, bio, posts, followers, following, highlights and button (Follow, Following or Edit profile).
-  - **X / Twitter**: handle, display name and followers. It can (and should) be different from Instagram.
+  - **X / Twitter**: handle, display name and followers. It can (and should) be different from Instagram. Leave the handle empty and the bot invents one that fits the character in their first X post; the extension saves it here.
   - **App de namoro** (dating app): age, distance, job, bio and up to 5 profile photos (the first one is the main photo).
   - **Photos** (Instagram and X): add several at once and write a short description for each one, preferably in English (it is only for the bot, never shown as a caption). Choose what each photo is for: **Perfil** (already posted before the story, shown on the grid), **Posts**, **Stories**, or **Posts e stories**. A photo never comes out twice in the same chat.
 - **Ícones dos apps**: tap each app (Instagram, X, Spotify, WhatsApp…) to upload its icon. They are used in lock screen notifications and the music player. Without one, a simple drawn icon is used.
