@@ -110,7 +110,7 @@ The `♪` line (music playing) and the `!` lines (notifications) are optional. A
 [[match:Jin|Sarah]]
 ```
 
-`date` shows a swipe card: big photo, name, age, distance, job, bio and the round buttons. With just the name, everything comes from the person's **App de namoro** box in the panel; anything written in the tag replaces the saved value. `match` shows the match screen with both pictures (phone owner first). Photos come from the dating app box (up to 5, shown as dots); without those, the profile photos or the profile picture are used. Only people with the dating app ticked are offered to the bot.
+`date` shows a swipe card: big photo, name, age, distance, job, bio and the round buttons. With just the name, everything comes from the person's **App de namoro** box in the panel; anything written in the tag replaces the saved value. `match` shows the match screen with both pictures (phone owner first). Photos come from the dating app box (up to 5, shown as dots); without those, the profile photos or the profile picture are used. Only people with the dating app ticked are offered to the bot. Empty fields don't need filling in: the bot invents them the first time it shows that profile, and the extension saves what it wrote into the panel, so the profile stays the same afterwards (you can edit it there).
 
 ### Rescue
 
