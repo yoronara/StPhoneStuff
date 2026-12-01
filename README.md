@@ -33,9 +33,9 @@ Next to the chat box there is a 📱 button. Tap it, choose **Post insta**, **St
 
 The bot uses these on its own. You can also write them in your messages.
 
-### More than one of your own characters
+### Switching people on and off
 
-Add each of your characters as a person in the panel and tick **Minha OC** on each. A ticked person only takes part (in the bot's instructions and as "you" in texts) when your SillyTavern persona has that name or one of its other names; the others stay out of the story. So switching persona switches whose Instagram, phone and contacts are used.
+Every person in the panel has an **Ativa** box. Untick it to take that person out of the story without deleting anything: the bot is no longer told about them, and their name in tags no longer brings their pictures or profiles. Tick it again to bring them back. Handy for having several of your own characters and using one at a time.
 
 ### Text messages
 
