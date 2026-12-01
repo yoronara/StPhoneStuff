@@ -33,6 +33,10 @@ Next to the chat box there is a 📱 button. Tap it, choose **Post insta**, **St
 
 The bot uses these on its own. You can also write them in your messages.
 
+### More than one of your own characters
+
+Add each of your characters as a person in the panel and tick **Minha OC** on each. A ticked person only takes part (in the bot's instructions and as "you" in texts) when your SillyTavern persona has that name or one of its other names; the others stay out of the story. So switching persona switches whose Instagram, phone and contacts are used.
+
 ### Text messages
 
 ```
