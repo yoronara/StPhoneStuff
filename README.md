@@ -48,9 +48,22 @@ Every person in the panel has an **Ativa** box. Untick it to take that person ou
 
 One line per text, starting with `@` and the sender's name (the `@` matters: SillyTavern stops generating when a line starts with a character's name and a colon). The time is optional (`[[sms]]` works). When only one person texts, say who receives it: `[[sms:Jin|07:52]]`.
 
-The screen is always drawn the same way: **your character is on the right** (blue); if they are not in the chat, the bot's character is; otherwise whoever texted last. Received texts show the sender's little picture (on the last text of each run, like iMessage). The header shows the other person, with the name your character saved them under (panel, **Celular** box: who + saved as). Texts the bot repeats from an earlier block of the same message are not shown again.
+The screen is the phone of **whoever's scene it is**: in your messages your character's phone (your character on the right, blue), in the bot's messages the bot's character's phone (their texts on the right). If that character is not in the chat, the other main character's phone is used; otherwise whoever texted last. Received texts show the sender's little picture (on the last text of each run, like iMessage). The header shows the other person, with the name your character saved them under (panel, **Celular** box: who + saved as). Texts the bot repeats from an earlier block of the same message are not shown again.
 
 Older styles still work (`[[sms:Simon|❤|time]]`, `>>` / `::` lines) and are rewritten in the form above when a chat is opened, so the bot copies the simple format. The panel title shows the installed version.
+
+### Phone calls
+
+```
+[[call:Simon|missed|2]]
+[[call:Simon|incoming]]
+[[call:Simon|outgoing]]
+[[call:Simon|ended|4:12]]
+```
+
+One line on its own, shown on the phone of whoever's scene it is, with the name they saved the caller under. `missed` shows a missed-call notification (with the count), `incoming` the full incoming-call screen with Decline / Accept, `outgoing` the calling screen, `ended` a small "Call ended · 4:12" row.
+
+The 📱 button now also has **Mensagem** (pick who, type your texts one per line) and **Ligação** tabs, so you don't have to write these tags by hand.
 
 ### Blocking
 
