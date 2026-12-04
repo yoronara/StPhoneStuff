@@ -16,7 +16,7 @@ If you were using your own regex scripts or prompt toggles for phone screens, tu
 - **Circle**: tap it to pick the profile picture. It is uploaded straight into your ST.
 - **Arrow**: opens that person's apps, one box per app. Tick the box of each app the person has; unticked apps stay closed and the bot is not told about them.
   - **Celular** (phone): the contacts saved in **this person's** phone (who + saved as, e.g. Simon → ❤) and the wallpaper of their lock screen. Each phone has its own list; contacts not listed are named by the bot and saved here.
-  - **Músicas** (in the Celular box): songs that person listens to, one per line as `Song — Artist`. The bot picks lock-screen songs only from this list, and a made-up song is swapped for one of them. Without a list, the bot is told to use only real songs.
+  - **Músicas** (in the Celular box): songs that person listens to, one per line as `Song — Artist`. The bot picks lock-screen songs only from this list, and a made-up song is swapped for one of them. Without a list, the bot is told to use only real songs. **Importar playlist (CSV)** fills the list from a Spotify playlist exported at exportify.app (columns Track Name and Artist Name).
   - **Instagram**: handle, display name, bio, posts, followers, following, highlights and button (Follow, Following or Edit profile).
   - **X / Twitter**: handle, display name and followers. It can (and should) be different from Instagram. Leave the handle empty and the bot invents one that fits the character in their first X post; the extension saves it here.
   - **App de namoro** (dating app): age, distance, job, bio and up to 5 profile photos (the first one is the main photo).
